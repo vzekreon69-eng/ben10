@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+    <string name="zekreon.ben10miramod.Role.Ben10Impostor">Ben 10 Impostor</string>
+    <string name="zekreon.ben10miramod.Role.Ben10Impostor.IntroBlurb">Get a kill to wake up the Omnitrix.</string>
+    <string name="zekreon.ben10miramod.Role.Ben10Impostor.MedDescription">Each kill unlocks an alien. Each alien can kill once.</string>
+    <string name="zekreon.ben10miramod.Role.Ben10Impostor.TabDescription">Kill as a human to unlock aliens. Transform to use one. Each alien can kill once per game.</string>
+    <string name="ben10.button.omnitrix">Omnitrix</string>
+    <string name="ben10.button.select">Alien</string>
+    <string name="ben10.button.ability">Alien Kill</string>
+    <string name="ben10.settings.group">Ben 10 Impostor</string>
+    <string name="ben10.settings.transformCooldown">Transform Cooldown</string>
+    <string name="ben10.settings.alienDuration">Alien Duration</string>
+</resources>

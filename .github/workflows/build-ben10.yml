@@ -1,0 +1,22 @@
+name: Build Ben 10 mod
+on: [push, workflow_dispatch]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Build
+        shell: bash
+        run: dotnet build Ben10MiraMod/Ben10MiraMod.csproj -c Release 2>&1 | tee build.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ben10-build
+          path: |
+            build.txt
+            Ben10MiraMod/bin/Release/net6.0/Ben10MiraMod.dll
+            Ben10MiraMod/bin/Release/net6.0/MiraAPI.dll
