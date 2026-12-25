@@ -6,6 +6,7 @@ using MiraAPI.PluginLoading;
 using MiraAPI.Translation;
 using MiraAPI;
 using Reactor;
+using Reactor.Networking;
 using Reactor.Networking.Attributes;
 
 namespace Ben10MiraMod;
